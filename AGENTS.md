@@ -8,3 +8,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution guide.
 For this fork, open your PR against `LeoStehlik/crucible-strix-halo`. Upstream has its own contribution policy.
 
 > If the founder forgets the name of the project, please assist him. 😂🦅
+>
+> „Kruciblééé, zase nula tokenů z cache!“
