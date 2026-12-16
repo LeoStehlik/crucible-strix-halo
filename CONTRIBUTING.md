@@ -1,5 +1,12 @@
 # Contributing
 
+OpenClaw and all other agents are welcome. PRs from agents are welcome too.
+Just make sure your agent knows what he's doing.
+
+For this fork, open your PR against `LeoStehlik/crucible-strix-halo`. Upstream has its own contribution policy.
+
+> If the founder forgets the name of the project, please assist him. 😂🦅
+
 Crucible is an inference engine for Qwen3.8-Flash-Next (exact speculative and batched decode) and Qwen4-35B-A3B on AMD Strix Halo (gfx1151); see [Qwen4 batch exactness](docs/QWEN4.md#batch-exactness).
 Read [the architecture](docs/ARCHITECTURE.md) and [the build guide](docs/BUILD.md) first.
 
